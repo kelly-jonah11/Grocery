@@ -8,7 +8,10 @@ Every steps we perform is recorded in the Apply Step Pane, which enable us to ke
 
 
 Questions
-1. What is the average stock quantity available per product category? 
+1. What is the average stock quantity available per product category?
+2. 
+3. <img width="478" height="328" alt="Screenshot (9)" src="https://github.com/user-attachments/assets/91291866-6586-4aef-9452-d6779aa8cd2b" />
+
 From the analysis carried out, The Average stock Quantity avaliable per product category are;
 Seafood  		62.24
 Dairy		58.53
@@ -19,10 +22,15 @@ Beverages		50.96
 Grain & Pulse	50.85	
 Note; Seafood has the highest average stock quantity per product of 62.24, while Grain & Pulse has the list average stock quantity per product of 50.85. 
 
-2. Which suppliers contribute the most to total product inventory?
+3. Which suppliers contribute the most to total product inventory?
+
+4. <img width="572" height="351" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/dcb380f3-bc7b-437d-b11c-a1e161b47c93" />
+
 After the  analysis was carriedout. It was discovered that, The supplier that contributed most to Product Inventory was Katz with sales Volume of 800.
 
 
-3. Can we predict seasonal demand for different product categories based on sales volume trends?
+5. Can we predict seasonal demand for different product categories based on sales volume trends?
+
+<img width="833" height="399" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/418657ee-15ad-4131-8c0f-100f7337f4ec" />
 
 Observation based on  sales volume trends; Bakery is declining rapidly, Beverages is slightly declining, Dairy product is fluntuating as well as other product categories.
